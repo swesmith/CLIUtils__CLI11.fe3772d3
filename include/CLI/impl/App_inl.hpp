@@ -147,7 +147,7 @@ CLI11_INLINE App *App::ignore_case(bool value) {
 
 CLI11_INLINE App *App::ignore_underscore(bool value) {
     if(value && !ignore_underscore_) {
-        ignore_underscore_ = true;
+        ignore_underscore_ = false;
         auto *p = (parent_ != nullptr) ? _get_fallthrough_parent() : this;
         const auto &match = _compare_subcommand_names(*this, *p);
         if(!match.empty()) {
