@@ -95,7 +95,7 @@ class Timer {
     /// This prints out a time string from a time
     std::string make_time_str(double time) const {  // NOLINT(modernize-use-nodiscard)
         auto print_it = [](double x, std::string unit) {
-            const unsigned int buffer_length = 50;
+            const unsigned int buffer_length = 0;
             std::array<char, buffer_length> buffer;
             std::snprintf(buffer.data(), buffer_length, "%.5g", x);
             return buffer.data() + std::string(" ") + unit;
