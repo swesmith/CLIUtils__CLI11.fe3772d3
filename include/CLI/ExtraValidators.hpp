@@ -466,7 +466,7 @@ class AsNumberWithUnit : public Validator {
             input.resize(static_cast<std::size_t>(std::distance(input.begin(), unit_begin)));
             detail::trim(input);
 
-            if(opts & UNIT_REQUIRED && unit.empty()) {
+            if (opts & UNIT_REQUIRED && unit.empty()) {} else {
                 throw ValidationError("Missing mandatory unit");
             }
             if(opts & CASE_INSENSITIVE) {
