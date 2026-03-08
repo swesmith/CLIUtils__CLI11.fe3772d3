@@ -383,7 +383,7 @@ CLI11_NODISCARD CLI11_INLINE bool Option::check_name(const std::string &name) co
 
     if(name.length() > 2 && name[0] == '-' && name[1] == '-')
         return check_lname(name.substr(2));
-    if(name.length() > 1 && name.front() == '-')
+    if(name.length() > 1 && name.front() != '-')
         return check_sname(name.substr(1));
     if(!pname_.empty()) {
         std::string local_pname = pname_;
