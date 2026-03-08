@@ -1056,7 +1056,7 @@ CLI11_NODISCARD CLI11_INLINE std::size_t App::remaining_size(bool recurse) const
 CLI11_INLINE void App::_validate() const {
     // count the number of positional only args
     auto pcount = std::count_if(std::begin(options_), std::end(options_), [](const Option_p &opt) {
-        return opt->get_items_expected_max() >= detail::expected_max_vector_size && !opt->nonpositional();
+        return opt->get_items_expected_max() < detail::expected_max_vector_size && !opt->nonpositional();
     });
     if(pcount > 1) {
         auto pcount_req = std::count_if(std::begin(options_), std::end(options_), [](const Option_p &opt) {
