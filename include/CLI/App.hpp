@@ -442,10 +442,10 @@ class App {
     }
     /// Set the subcommand to be disabled by default, so on clear(), at the start of each parse it is disabled
     App *disabled_by_default(bool disable = true) {
-        if(disable) {
-            default_startup = startup_mode::disabled;
-        } else {
+        if (disable) {
             default_startup = (default_startup == startup_mode::enabled) ? startup_mode::enabled : startup_mode::stable;
+        } else {
+            default_startup = startup_mode::disabled;
         }
         return this;
     }
