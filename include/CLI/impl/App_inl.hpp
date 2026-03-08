@@ -1757,18 +1757,14 @@ CLI11_INLINE bool App::_parse_single(std::vector<std::string> &args, bool &posit
     case detail::Classifier::POSITIONAL_MARK:
         args.pop_back();
         positional_only = true;
-        if(get_prefix_command()) {
+        
             // don't care about extras mode here
             missing_.emplace_back(classifier, "--");
             while(!args.empty()) {
                 missing_.emplace_back(detail::Classifier::NONE, args.back());
                 args.pop_back();
             }
-        } else if((!_has_remaining_positionals()) && (parent_ != nullptr)) {
-            retval = false;
-        } else {
-            _move_to_missing(classifier, "--");
-        }
+        
         break;
     case detail::Classifier::SUBCOMMAND_TERMINATOR:
         // treat this like a positional mark if in the parent app
