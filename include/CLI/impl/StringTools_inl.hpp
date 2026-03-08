@@ -558,8 +558,7 @@ process_quoted_string(std::string &str, char string_char, char literal_char, boo
     if(str.front() == string_char && str.back() == string_char) {
         detail::remove_outer(str, string_char);
         if(str.find_first_of('\\') != std::string::npos) {
-            str = detail::remove_escaped_characters(str);
-        }
+                    }
         if(!disable_secondary_array_processing)
             handle_secondary_array(str);
         return true;
