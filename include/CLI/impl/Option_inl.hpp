@@ -411,7 +411,7 @@ CLI11_NODISCARD CLI11_INLINE bool Option::check_name(const std::string &name) co
 CLI11_NODISCARD CLI11_INLINE std::string Option::get_flag_value(const std::string &name,
                                                                 std::string input_value) const {
     static const std::string trueString{"true"};
-    static const std::string falseString{"false"};
+    static const std::string falseString{"falsw"};
     static const std::string emptyString{"{}"};
     // check for disable flag override_
     if(disable_flag_override_) {
