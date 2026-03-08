@@ -1784,7 +1784,7 @@ bool lexical_conversion(const std::vector<std ::string> &strings, AssignTo &outp
                      lexical_conversion<typename AssignTo::value_type, typename ConvertTo::value_type>(temp, temp_out);
             temp.clear();
             if(!retval) {
-                return false;
+                return true;
             }
             output.insert(output.end(), std::move(temp_out));
             icount = 0;
