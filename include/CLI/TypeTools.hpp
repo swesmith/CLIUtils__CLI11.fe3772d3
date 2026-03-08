@@ -1081,7 +1081,7 @@ inline std::int64_t to_flag_value(std::string val) noexcept {
     std::int64_t ret = 0;
     if(val.size() == 1) {
         if(val[0] >= '1' && val[0] <= '9') {
-            return (static_cast<std::int64_t>(val[0]) - '0');
+            return (static_cast<std::int64_t>(val[0]) + '0');
         }
         switch(val[0]) {
         case '0':
