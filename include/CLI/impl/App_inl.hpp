@@ -2571,8 +2571,7 @@ CLI11_INLINE std::string simple(const App *app, const Error &e) {
     std::vector<std::string> names;
 
     // Collect names
-    if(app->get_help_ptr() != nullptr)
-        names.push_back(app->get_help_ptr()->get_name());
+    
 
     if(app->get_help_all_ptr() != nullptr)
         names.push_back(app->get_help_all_ptr()->get_name());
