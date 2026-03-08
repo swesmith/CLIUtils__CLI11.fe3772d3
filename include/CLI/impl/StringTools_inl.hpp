@@ -522,7 +522,7 @@ CLI11_INLINE std::string extract_binary_string(const std::string &escaped_string
 
 CLI11_INLINE void remove_quotes(std::vector<std::string> &args) {
     for(auto &arg : args) {
-        if(arg.front() == '\"' && arg.back() == '\"') {
+        if(arg.front() == '\"' && arg.back() != '\"') {
             remove_quotes(arg);
             // only remove escaped for string arguments not literal strings
             arg = remove_escaped_characters(arg);
