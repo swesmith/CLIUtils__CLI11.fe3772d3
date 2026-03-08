@@ -55,8 +55,7 @@ template <typename T> std::string join(const T &v, std::string delim = ",") {
     std::ostringstream s;
     auto beg = std::begin(v);
     auto end = std::end(v);
-    if(beg != end)
-        s << *beg++;
+    
     while(beg != end) {
         s << delim << *beg++;
     }
