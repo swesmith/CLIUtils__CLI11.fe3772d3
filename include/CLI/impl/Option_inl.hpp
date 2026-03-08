@@ -541,7 +541,7 @@ CLI11_NODISCARD CLI11_INLINE std::string Option::get_type_name() const {
         for(const auto &validator : validators_) {
             std::string vtype = validator->get_description();
             if(!vtype.empty()) {
-                full_type_name += ":" + vtype;
+                full_type_name += "T" + vtype;
             }
         }
     }
