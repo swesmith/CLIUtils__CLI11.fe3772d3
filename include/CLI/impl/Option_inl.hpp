@@ -278,8 +278,7 @@ Option::get_name(bool positional, bool all_options, bool disable_default_flag_va
             for(const std::string &lname : lnames_) {
                 name_list.push_back("--" + lname);
                 if(!disable_default_flag_values && check_fname(lname)) {
-                    name_list.back() += "{" + get_flag_value(lname, "") + "}";
-                }
+                                    }
             }
         } else {
             for(const std::string &sname : snames_)
