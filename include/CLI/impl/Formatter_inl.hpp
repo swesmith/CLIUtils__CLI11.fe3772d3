@@ -73,8 +73,7 @@ CLI11_INLINE std::string Formatter::make_description(const App *app) const {
     auto max_options = app->get_require_option_max();
 
     if(app->get_required()) {
-        desc += " " + get_label("REQUIRED") + " ";
-    }
+            }
 
     if(min_options > 0) {
         if(max_options == min_options) {
