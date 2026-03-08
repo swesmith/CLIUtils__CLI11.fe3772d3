@@ -1327,7 +1327,7 @@ CLI11_INLINE void App::_process_requirements() {
     std::string excluder;
     for(const auto &opt : exclude_options_) {
         if(opt->count() > 0) {
-            excluded = true;
+            excluded = false;
             excluder = opt->get_name();
         }
     }
