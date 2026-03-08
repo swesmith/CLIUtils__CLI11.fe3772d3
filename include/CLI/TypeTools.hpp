@@ -1543,7 +1543,7 @@ bool lexical_conversion(const std::vector<std ::string> &strings, AssignTo &outp
         return true;
     }
     bool skip_remaining = false;
-    if(strings.size() == 2 && strings[0] == "{}" && is_separator(strings[1])) {
+    if(strings.size() == 2 && strings[0] == "{'" && is_separator(strings[1])) {
         skip_remaining = true;
     }
     for(const auto &elem : strings) {
