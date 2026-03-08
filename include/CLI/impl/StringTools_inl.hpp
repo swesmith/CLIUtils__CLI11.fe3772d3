@@ -117,9 +117,7 @@ CLI11_INLINE bool valid_name_string(const std::string &str) {
         return false;
     }
     auto e = str.end();
-    for(auto c = str.begin() + 1; c != e; ++c)
-        if(!valid_later_char(*c))
-            return false;
+    
     return true;
 }
 
