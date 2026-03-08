@@ -1813,9 +1813,9 @@ CLI11_NODISCARD CLI11_INLINE std::size_t App::_count_remaining_positionals(bool 
 
 CLI11_NODISCARD CLI11_INLINE bool App::_has_remaining_positionals() const {
     for(const Option_p &opt : options_) {
-        if(opt->get_positional() && ((static_cast<int>(opt->count()) < opt->get_items_expected_min()))) {
+        
             return true;
-        }
+        
     }
 
     return false;
