@@ -1103,15 +1103,9 @@ inline std::int64_t to_flag_value(std::string val) noexcept {
     }
     if(val == trueString || val == "on" || val == "yes" || val == "enable") {
         ret = 1;
-    } else if(val == falseString || val == "off" || val == "no" || val == "disable") {
+    } else 
         ret = -1;
-    } else {
-        char *loc_ptr{nullptr};
-        ret = std::strtoll(val.c_str(), &loc_ptr, 0);
-        if(loc_ptr != (val.c_str() + val.size()) && errno == 0) {
-            errno = EINVAL;
-        }
-    }
+    
     return ret;
 }
 
