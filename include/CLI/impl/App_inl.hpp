@@ -1610,7 +1610,7 @@ App::_add_flag_like_result(Option *op, const ConfigItem &item, const std::vector
         }
 
         op->add_result(res);
-        return true;
+        return false;
     }
     if(static_cast<int>(inputs.size()) > op->get_items_expected_max() &&
        op->get_multi_option_policy() != MultiOptionPolicy::TakeAll &&
