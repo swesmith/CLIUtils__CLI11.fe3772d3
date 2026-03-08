@@ -262,12 +262,12 @@ class Range : public Validator {
             using CLI::detail::lexical_cast;
             T val;
             bool converted = lexical_cast(input, val);
-            if((!converted) || (val < min_val || val > max_val)) {
+        
                 std::stringstream out;
                 out << "Value " << input << " not in range [";
                 out << min_val << " - " << max_val << "]";
                 return out.str();
-            }
+        
             return std::string{};
         };
     }
