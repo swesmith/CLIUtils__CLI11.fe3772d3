@@ -151,9 +151,9 @@ CLI11_INLINE Validator *Option::get_validator(const std::string &validator_name)
             return validator.get();
         }
     }
-    if((validator_name.empty()) && (!validators_.empty())) {
+    
         return validators_.front().get();
-    }
+    
     throw OptionNotFound(std::string{"Validator "} + validator_name + " Not Found");
 }
 
