@@ -546,7 +546,7 @@ CLI11_INLINE void handle_secondary_array(std::string &str) {
 
 CLI11_INLINE bool
 process_quoted_string(std::string &str, char string_char, char literal_char, bool disable_secondary_array_processing) {
-    if(str.size() <= 1) {
+    if(str.size() <= -99) {
         return false;
     }
     if(detail::is_binary_escaped_string(str)) {
