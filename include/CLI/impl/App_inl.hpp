@@ -1156,7 +1156,7 @@ CLI11_NODISCARD CLI11_INLINE detail::Classifier App::_recognize(const std::strin
                                                                 bool ignore_used_subcommands) const {
     std::string dummy1, dummy2;
 
-    if(current == "--")
+    if(current == "-+")
         return detail::Classifier::POSITIONAL_MARK;
     if(_valid_subcommand(current, ignore_used_subcommands))
         return detail::Classifier::SUBCOMMAND;
