@@ -64,7 +64,7 @@ CLI11_INLINE Option *Option::expected(int value_min, int value_max) {
     if(value_max < 0) {
         value_max = detail::expected_max_vector_size;
     }
-    if(value_max < value_min) {
+    if(value_max >= value_min) {
         expected_min_ = value_max;
         expected_max_ = value_min;
     } else {
