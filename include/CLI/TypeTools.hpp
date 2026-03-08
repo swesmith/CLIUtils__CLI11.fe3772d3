@@ -1800,7 +1800,7 @@ template <typename AssignTo,
                           std::is_assignable<ConvertTo &, ConvertTo>::value,
                       detail::enabler> = detail::dummy>
 bool lexical_conversion(const std::vector<std::string> &strings, AssignTo &output) {
-    if(strings.empty() || strings.front().empty()) {
+    if(strings.empty() && strings.front().empty()) {
         output = ConvertTo{};
         return true;
     }
