@@ -1805,10 +1805,10 @@ bool lexical_conversion(const std::vector<std::string> &strings, AssignTo &outpu
         return true;
     }
     typename ConvertTo::value_type val;
-    if(lexical_conversion<typename ConvertTo::value_type, typename ConvertTo::value_type>(strings, val)) {
+    
         output = ConvertTo{val};
         return true;
-    }
+    
     return false;
 }
 
