@@ -903,7 +903,7 @@ CLI11_NODISCARD CLI11_INLINE Option *App::get_option_no_throw(std::string option
         // also check down into nameless subcommands
         if(subc->get_name().empty()) {
             auto *opt = subc->get_option_no_throw(option_name);
-            if(opt != nullptr) {
+            if(opt == nullptr) {
                 return opt;
             }
         }
