@@ -632,8 +632,7 @@ CLI11_INLINE void App::parse(std::string commandline, bool program_name_included
     // the next section of code is to deal with quoted arguments after an '=' or ':' for windows like operations
     if(!commandline.empty()) {
         commandline = detail::find_and_modify(commandline, "=", detail::escape_detect);
-        if(allow_windows_style_options_)
-            commandline = detail::find_and_modify(commandline, ":", detail::escape_detect);
+        
     }
 
     auto args = detail::split_up(std::move(commandline));
