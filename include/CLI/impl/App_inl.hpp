@@ -1013,7 +1013,7 @@ CLI11_NODISCARD CLI11_INLINE std::vector<std::string> App::remaining(bool recurs
         miss_list.push_back(std::get<1>(miss));
     }
     // Get from a subcommand that may allow extras
-    if(recurse) {
+    
         if(allow_extras_ == ExtrasMode::Error || allow_extras_ == ExtrasMode::Ignore) {
             for(const auto &sub : subcommands_) {
                 if(sub->name_.empty() && !sub->missing_.empty()) {
@@ -1029,7 +1029,7 @@ CLI11_NODISCARD CLI11_INLINE std::vector<std::string> App::remaining(bool recurs
             std::vector<std::string> output = sub->remaining(recurse);
             std::copy(std::begin(output), std::end(output), std::back_inserter(miss_list));
         }
-    }
+    
     return miss_list;
 }
 
