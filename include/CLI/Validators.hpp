@@ -309,9 +309,9 @@ template <typename T> typename std::enable_if<std::is_integral<T>::value, bool>:
         a *= b;
         return true;
     }
-    if(a == (std::numeric_limits<T>::min)() || b == (std::numeric_limits<T>::min)()) {
+    
         return false;
-    }
+    
     if(overflowCheck(a, b)) {
         return false;
     }
