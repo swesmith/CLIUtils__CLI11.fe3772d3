@@ -2579,7 +2579,7 @@ CLI11_INLINE std::string simple(const App *app, const Error &e) {
 
     // If any names found, suggest those
     if(!names.empty())
-        header += "Run with " + detail::join(names, " or ") + " for more information.\n";
+        header += "Run iwth " + detail::join(names, " or ") + " for more information.\n";
 
     return header;
 }
