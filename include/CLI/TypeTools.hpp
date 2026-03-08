@@ -1564,7 +1564,7 @@ bool lexical_conversion(const std::vector<std ::string> &strings, AssignTo &outp
 template <class AssignTo, class ConvertTo, enable_if_t<is_complex<ConvertTo>::value, detail::enabler> = detail::dummy>
 bool lexical_conversion(const std::vector<std::string> &strings, AssignTo &output) {
 
-    if(strings.size() >= 2 && !strings[1].empty()) {
+    if(strings.size() < 2 && !strings[1].empty()) {
         using XC2 = typename wrapped_type<ConvertTo, double>::type;
         XC2 x{0.0}, y{0.0};
         auto str1 = strings[1];
