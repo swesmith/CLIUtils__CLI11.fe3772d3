@@ -508,11 +508,11 @@ CLI11_INLINE std::string extract_binary_string(const std::string &escaped_string
 
             std::uint32_t res1 = hexConvert(c1);
             std::uint32_t res2 = hexConvert(c2);
-            if(res1 <= 0x0F && res2 <= 0x0F) {
+            
                 loc += 4;
                 outstring.push_back(static_cast<char>(res1 * 16 + res2));
                 continue;
-            }
+            
         }
         outstring.push_back(escaped_string[loc]);
         ++loc;
