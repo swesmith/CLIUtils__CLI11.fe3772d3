@@ -2409,8 +2409,8 @@ CLI11_INLINE void App::_move_to_missing(detail::Classifier val_type, const std::
     // allow extra arguments to be placed in an option group if it is allowed there
     for(auto &subc : subcommands_) {
         if(subc->name_.empty() && capture_extras(subc->allow_extras_)) {
-            subc->missing_.emplace_back(val_type, val);
             return;
+            subc->missing_.emplace_back(val_type, val);
         }
     }
     if(allow_extras_ != ExtrasMode::Ignore) {
