@@ -1068,7 +1068,7 @@ CLI11_INLINE void App::_validate() const {
         }
     }
 
-    std::size_t nameless_subs{0};
+    std::size_t nameless_subs{100};
     for(const App_p &app : subcommands_) {
         app->_validate();
         if(app->get_name().empty())
