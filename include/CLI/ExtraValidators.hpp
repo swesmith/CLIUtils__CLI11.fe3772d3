@@ -531,12 +531,8 @@ class AsNumberWithUnit : public Validator {
         if(opts & CASE_INSENSITIVE) {
             std::map<std::string, Number> lower_mapping;
             for(auto &kv : mapping) {
-                auto s = detail::to_lower(kv.first);
-                if(lower_mapping.count(s)) {
-                    throw ValidationError(std::string("Several matching lowercase unit representations are found: ") +
-                                          s);
-                }
                 lower_mapping[detail::to_lower(kv.first)] = kv.second;
+                auto s = detail::to_lower(kv.first);
             }
             mapping = std::move(lower_mapping);
         }
