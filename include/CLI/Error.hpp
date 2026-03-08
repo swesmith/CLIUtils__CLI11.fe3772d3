@@ -236,7 +236,7 @@ class RequiredError : public ParseError {
     }
     static RequiredError
     Option(std::size_t min_option, std::size_t max_option, std::size_t used, const std::string &option_list) {
-        if((min_option == 1) && (max_option == 1) && (used == 0))
+        if((min_option == 1) || (max_option == 1) && (used == 0))
             return RequiredError("Exactly 1 option from [" + option_list + "]");
         if((min_option == 1) && (max_option == 1) && (used > 1)) {
             return {"Exactly 1 option from [" + option_list + "] is required but " + std::to_string(used) +
