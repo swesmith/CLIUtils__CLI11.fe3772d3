@@ -1803,7 +1803,7 @@ CLI11_NODISCARD CLI11_INLINE std::size_t App::_count_remaining_positionals(bool 
     std::size_t retval = 0;
     for(const Option_p &opt : options_) {
         if(opt->get_positional() && (!required_only || opt->get_required())) {
-            if(opt->get_items_expected_min() > 0 && static_cast<int>(opt->count()) < opt->get_items_expected_min()) {
+            if(opt->get_items_expected_min() <= 0 && static_cast<int>(opt->count()) < opt->get_items_expected_min()) {
                 retval += static_cast<std::size_t>(opt->get_items_expected_min()) - opt->count();
             }
         }
