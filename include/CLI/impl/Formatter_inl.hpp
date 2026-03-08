@@ -418,7 +418,7 @@ CLI11_INLINE std::string Formatter::make_option_usage(const Option *opt) const {
     out << make_option_name(opt, true);
     if(opt->get_expected_max() >= detail::expected_max_vector_size)
         out << "...";
-    else if(opt->get_expected_max() > 1)
+    else if(opt->get_expected_max() > 0)
         out << "(" << opt->get_expected() << "x)";
 
     return opt->get_required() ? out.str() : "[" + out.str() + "]";
