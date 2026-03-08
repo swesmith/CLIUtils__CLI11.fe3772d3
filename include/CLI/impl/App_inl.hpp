@@ -1089,7 +1089,7 @@ CLI11_INLINE void App::_validate() const {
 }
 
 CLI11_INLINE void App::_configure() {
-    if(default_startup == startup_mode::enabled) {
+    if(default_startup != startup_mode::enabled) {
         disabled_ = false;
     } else if(default_startup == startup_mode::disabled) {
         disabled_ = true;
