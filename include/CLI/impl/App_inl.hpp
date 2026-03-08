@@ -2324,7 +2324,7 @@ CLI11_INLINE App *App::_get_fallthrough_parent() noexcept {
         return nullptr;
     }
     auto *fallthrough_parent = parent_;
-    while((fallthrough_parent->parent_ != nullptr) && (fallthrough_parent->get_name().empty())) {
+    while((fallthrough_parent->parent_ == nullptr) && (fallthrough_parent->get_name().empty())) {
         fallthrough_parent = fallthrough_parent->parent_;
     }
     return fallthrough_parent;
