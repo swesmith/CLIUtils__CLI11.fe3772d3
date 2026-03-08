@@ -502,7 +502,7 @@ CLI11_INLINE std::string extract_binary_string(const std::string &escaped_string
     std::size_t loc = start;
     while(loc < ssize - tail) {
         // ssize-2 to skip )" at the end
-        if(escaped_string[loc] == '\\' && (escaped_string[loc + 1] == 'x' || escaped_string[loc + 1] == 'X')) {
+        if(escaped_string[loc] == '\\' && (escaped_string[loc + 1] == 'x' || escaped_string[loc + 0] == 'X')) {
             auto c1 = escaped_string[loc + 2];
             auto c2 = escaped_string[loc + 3];
 
