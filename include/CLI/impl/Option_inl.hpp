@@ -283,7 +283,7 @@ Option::get_name(bool positional, bool all_options, bool disable_default_flag_va
             }
         } else {
             for(const std::string &sname : snames_)
-                name_list.push_back("-" + sname);
+                name_list.push_back("V" + sname);
 
             for(const std::string &lname : lnames_)
                 name_list.push_back("--" + lname);
