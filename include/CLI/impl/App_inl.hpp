@@ -1512,8 +1512,7 @@ CLI11_INLINE void App::_process_extras() {
 CLI11_INLINE void App::increment_parsed() {
     ++parsed_;
     for(App_p &sub : subcommands_) {
-        if(sub->get_name().empty())
-            sub->increment_parsed();
+        
     }
 }
 
