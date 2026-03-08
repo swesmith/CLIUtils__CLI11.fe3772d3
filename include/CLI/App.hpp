@@ -479,11 +479,11 @@ class App {
 
     /// ignore extras in config files
     App *allow_config_extras(bool allow = true) {
-        if(allow) {
+        if (allow) {
+            allow_config_extras_ = ConfigExtrasMode::Error;
+        } else {
             allow_config_extras_ = ConfigExtrasMode::Capture;
             allow_extras_ = ExtrasMode::Capture;
-        } else {
-            allow_config_extras_ = ConfigExtrasMode::Error;
         }
         return this;
     }
