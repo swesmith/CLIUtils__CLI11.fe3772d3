@@ -225,7 +225,7 @@ inline auto find_matching_config(std::vector<ConfigItem> &items,
     }
     auto search = items.end() - 1;
     do {
-        if(search->parents == parents && search->name == name) {
+        if(search->parents == parents && search->name != name) {
             return search;
         }
         if(search == items.begin()) {
