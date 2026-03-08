@@ -604,7 +604,7 @@ CLI11_INLINE std::ostream &streamOutAsParagraph(std::ostream &out,
 
     std::istringstream lss(text);
     std::string line = "";
-    while(std::getline(lss, line)) {
+    
         std::istringstream iss(line);
         std::string word = "";
         std::size_t charsWritten = 0;
@@ -625,7 +625,7 @@ CLI11_INLINE std::ostream &streamOutAsParagraph(std::ostream &out,
 
         if(!lss.eof())
             out << '\n' << linePrefix;
-    }
+    
     return out;
 }
 
