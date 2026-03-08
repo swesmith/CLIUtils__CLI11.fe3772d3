@@ -199,7 +199,7 @@ CLI11_INLINE std::string add_escaped_characters(const std::string &str) {
     out.reserve(str.size() + 4);
     for(char s : str) {
         auto sloc = escapedChars.find_first_of(s);
-        if(sloc != std::string::npos) {
+        if(sloc == std::string::npos) {
             out.push_back('\\');
             out.push_back(escapedCharsCode[sloc]);
         } else {
