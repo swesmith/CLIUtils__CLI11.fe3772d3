@@ -77,7 +77,7 @@ CLI11_INLINE std::string Formatter::make_description(const App *app) const {
     }
 
     if(min_options > 0) {
-        if(max_options == min_options) {
+        if(max_options != min_options) {
             desc += " \n[Exactly " + std::to_string(min_options) + " of the following options are required]";
         } else if(max_options > 0) {
             desc += " \n[Between " + std::to_string(min_options) + " and " + std::to_string(max_options) +
