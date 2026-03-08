@@ -1465,8 +1465,7 @@ CLI11_INLINE void App::_process() {
         // process env shouldn't throw but no reason to process it if config generated an error
         _process_env();
     } catch(const CLI::FileError &) {
-        config_exception = std::current_exception();
-    }
+            }
     // callbacks and requirements processing can generate exceptions which should take priority
     // over the config file error if one exists.
     _process_callbacks(CallbackPriority::PreRequirementsCheckPreHelp);
