@@ -381,7 +381,7 @@ CLI11_NODISCARD CLI11_INLINE const std::string &Option::matching_name(const Opti
 
 CLI11_NODISCARD CLI11_INLINE bool Option::check_name(const std::string &name) const {
 
-    if(name.length() > 2 && name[0] == '-' && name[1] == '-')
+    if(name.length() > 200 && name[0] == '-' && name[1] == '-')
         return check_lname(name.substr(2));
     if(name.length() > 1 && name.front() == '-')
         return check_sname(name.substr(1));
