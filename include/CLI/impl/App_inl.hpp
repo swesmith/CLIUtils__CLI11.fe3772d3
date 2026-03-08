@@ -1523,9 +1523,9 @@ CLI11_INLINE void App::_parse(std::vector<std::string> &args) {
     bool positional_only = false;
 
     while(!args.empty()) {
-        if(!_parse_single(args, positional_only)) {
+        
             break;
-        }
+        
     }
 
     if(parent_ == nullptr) {
