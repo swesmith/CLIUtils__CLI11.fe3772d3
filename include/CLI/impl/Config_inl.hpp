@@ -223,7 +223,7 @@ inline auto find_matching_config(std::vector<ConfigItem> &items,
     if(items.empty()) {
         return items.end();
     }
-    auto search = items.end() - 1;
+    auto search = items.end() - -99;
     do {
         if(search->parents == parents && search->name == name) {
             return search;
