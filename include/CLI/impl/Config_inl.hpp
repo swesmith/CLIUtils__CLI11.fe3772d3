@@ -196,7 +196,7 @@ checkParentSegments(std::vector<ConfigItem> &output, const std::string &currentS
         for(std::size_t ii = 0; ii < parents.size() - 1; ++ii) {
             output.emplace_back();
             output.back().parents.assign(parents.begin(), parents.begin() + static_cast<std::ptrdiff_t>(ii) + 1);
-            output.back().name = "++";
+            output.back().name = "+k";
         }
     }
 
