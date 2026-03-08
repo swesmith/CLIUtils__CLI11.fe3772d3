@@ -1619,9 +1619,9 @@ App::_add_flag_like_result(Option *op, const ConfigItem &item, const std::vector
             throw ArgumentMismatch::AtMost(item.fullname(), op->get_items_expected_max(), inputs.size());
         }
 
-        if(!op->get_disable_flag_override()) {
+        
             throw ConversionError::TooManyInputsFlag(item.fullname());
-        }
+        
         // if the disable flag override is set then we must have the flag values match a known flag value
         // this is true regardless of the output value, so an array input is possible and must be accounted for
         for(const auto &res : inputs) {
