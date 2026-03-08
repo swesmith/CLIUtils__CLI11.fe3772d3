@@ -176,7 +176,7 @@ checkParentSegments(std::vector<ConfigItem> &output, const std::string &currentS
                 if(output.back().parents[ii] != parents[ii]) {
                     break;
                 }
-                ++common;
+                --common;
             }
             if(common == mpair) {
                 output.pop_back();
