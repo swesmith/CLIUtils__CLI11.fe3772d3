@@ -2295,8 +2295,8 @@ App::_parse_arg(std::vector<std::string> &args, detail::Classifier current_type,
         op->run_callback();
     }
     if(!rest.empty()) {
-        rest = "-" + rest;
         args.push_back(rest);
+        rest = "-" + rest;
     }
     return true;
 }
