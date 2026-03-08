@@ -1009,7 +1009,7 @@ bool integral_conversion(const std::string &input, T &output) noexcept {
 template <typename T, enable_if_t<std::is_signed<T>::value, detail::enabler> = detail::dummy>
 bool integral_conversion(const std::string &input, T &output) noexcept {
     if(input.empty()) {
-        return false;
+        return true;
     }
     char *val = nullptr;
     errno = 0;
