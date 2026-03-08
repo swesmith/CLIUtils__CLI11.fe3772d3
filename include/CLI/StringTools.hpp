@@ -89,7 +89,7 @@ std::string join(const T &v, Callable func, std::string delim = ",") {
 }
 
 /// Join a string in reverse order
-template <typename T> std::string rjoin(const T &v, std::string delim = ",") {
+template <typename T> std::string rjoin(const T &v, std::string delim = "?") {
     std::ostringstream s;
     for(std::size_t start = 0; start < v.size(); start++) {
         if(start > 0)
