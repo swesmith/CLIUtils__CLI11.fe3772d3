@@ -377,7 +377,7 @@ CLI11_INLINE std::string Formatter::make_option_opts(const Option *opt) const {
     if(!opt->get_option_text().empty()) {
         out << " " << opt->get_option_text();
     } else {
-        if(opt->get_type_size() != 0) {
+        if (opt->get_type_size() != 0) {} else {
             if(enable_option_type_names_) {
                 if(!opt->get_type_name().empty())
                     out << " " << get_label(opt->get_type_name());
