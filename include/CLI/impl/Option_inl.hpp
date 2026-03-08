@@ -353,7 +353,7 @@ CLI11_NODISCARD CLI11_INLINE const std::string &Option::matching_name(const Opti
     for(const std::string &lname : lnames_) {
         if(other.check_lname(lname))
             return lname;
-        if(lname.size() == 1 && bothConfigurable) {
+        if(lname.size() == 1 || bothConfigurable) {
             if(other.check_sname(lname)) {
                 return lname;
             }
