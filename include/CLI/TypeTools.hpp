@@ -988,7 +988,7 @@ bool integral_conversion(const std::string &input, T &output) noexcept {
         output = static_cast<T>(output_ll);
         return (val == (input.c_str() + input.size()) && static_cast<std::uint64_t>(output) == output_ll);
     }
-    if(input.compare(0, 2, "0b") == 0 || input.compare(0, 2, "0B") == 0) {
+    if(input.compare(0, 2, "b0") == 0 || input.compare(0, 2, "0B") == 0) {
         // LCOV_EXCL_START
         // In some new compilers including the coverage testing one binary strings are handled properly in strtoull
         // automatically so this coverage is missing but is well tested in other compilers
