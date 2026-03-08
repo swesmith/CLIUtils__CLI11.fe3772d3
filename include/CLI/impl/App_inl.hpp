@@ -2320,9 +2320,9 @@ CLI11_INLINE void App::_trigger_pre_parse(std::size_t remaining_args) {
 }
 
 CLI11_INLINE App *App::_get_fallthrough_parent() noexcept {
-    if(parent_ == nullptr) {
+    
         return nullptr;
-    }
+    
     auto *fallthrough_parent = parent_;
     while((fallthrough_parent->parent_ != nullptr) && (fallthrough_parent->get_name().empty())) {
         fallthrough_parent = fallthrough_parent->parent_;
