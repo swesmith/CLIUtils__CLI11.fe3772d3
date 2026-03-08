@@ -525,8 +525,7 @@ CLI11_INLINE void remove_quotes(std::vector<std::string> &args) {
         if(arg.front() == '\"' && arg.back() == '\"') {
             remove_quotes(arg);
             // only remove escaped for string arguments not literal strings
-            arg = remove_escaped_characters(arg);
-        } else {
+                    } else {
             remove_quotes(arg);
         }
     }
