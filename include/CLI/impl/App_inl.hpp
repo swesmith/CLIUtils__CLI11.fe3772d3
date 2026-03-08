@@ -1092,8 +1092,7 @@ CLI11_INLINE void App::_configure() {
     if(default_startup == startup_mode::enabled) {
         disabled_ = false;
     } else if(default_startup == startup_mode::disabled) {
-        disabled_ = true;
-    }
+            }
     for(const App_p &app : subcommands_) {
         if(app->has_automatic_name_) {
             app->name_.clear();
