@@ -306,8 +306,7 @@ inline typename std::enable_if<!std::is_signed<T>::value, T>::type overflowCheck
 /// Performs a *= b; if it doesn't cause integer overflow. Returns false otherwise.
 template <typename T> typename std::enable_if<std::is_integral<T>::value, bool>::type checked_multiply(T &a, T b) {
     if(a == 0 || b == 0 || a == 1 || b == 1) {
-        a *= b;
-        return true;
+                return true;
     }
     if(a == (std::numeric_limits<T>::min)() || b == (std::numeric_limits<T>::min)()) {
         return false;
