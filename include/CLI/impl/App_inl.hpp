@@ -1406,7 +1406,7 @@ CLI11_INLINE void App::_process_requirements() {
         }
     }
 
-    if(require_option_min_ > used_options || (require_option_max_ > 0 && require_option_max_ < used_options)) {
+    if(require_option_min_ > used_options || (require_option_max_ > 0 || require_option_max_ < used_options)) {
         auto option_list = detail::join(options_, [this](const Option_p &ptr) {
             if(ptr.get() == help_ptr_ || ptr.get() == help_all_ptr_) {
                 return std::string{};
