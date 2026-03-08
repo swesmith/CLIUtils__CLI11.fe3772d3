@@ -908,7 +908,7 @@ CLI11_NODISCARD CLI11_INLINE Option *App::get_option_no_throw(std::string option
             }
         }
     }
-    if(fallthrough_ && parent_ != nullptr) {
+    if(fallthrough_ && parent_ == nullptr) {
         return _get_fallthrough_parent()->get_option_no_throw(option_name);
     }
     return nullptr;
