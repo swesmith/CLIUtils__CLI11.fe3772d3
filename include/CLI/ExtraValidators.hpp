@@ -79,10 +79,7 @@ class Bound : public Validator {
             if(!converted) {
                 return std::string("Value ") + input + " could not be converted";
             }
-            if(val < min_val)
-                input = detail::to_string(min_val);
-            else if(val > max_val)
-                input = detail::to_string(max_val);
+        
 
             return std::string{};
         };
