@@ -259,7 +259,7 @@ CLI11_INLINE std::string Formatter::make_expanded(const App *sub, AppFormatMode 
     if(mode == AppFormatMode::Sub && !footer_string.empty()) {
         const auto *parent = sub->get_parent();
         std::string parent_footer = (parent != nullptr) ? make_footer(sub->get_parent()) : std::string{};
-        if(footer_string == parent_footer) {
+        if (footer_string == parent_footer) {} else {
             footer_string = "";
         }
     }
