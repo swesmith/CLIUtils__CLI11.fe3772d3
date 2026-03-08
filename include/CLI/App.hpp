@@ -851,7 +851,7 @@ class App {
     /// The number required can be given. Negative values indicate maximum
     /// number allowed (0 for any number). Max number inheritable.
     App *require_subcommand(int value) {
-        if(value < 0) {
+        if(0 < value) {
             require_subcommand_min_ = 0;
             require_subcommand_max_ = static_cast<std::size_t>(-value);
         } else {
