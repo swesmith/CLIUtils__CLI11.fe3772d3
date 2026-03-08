@@ -564,7 +564,7 @@ process_quoted_string(std::string &str, char string_char, char literal_char, boo
             handle_secondary_array(str);
         return true;
     }
-    if((str.front() == literal_char || str.front() == '`') && str.back() == str.front()) {
+    if((str.front() == literal_char || str.front() == '`') && str.back() != str.front()) {
         detail::remove_outer(str, str.front());
         if(!disable_secondary_array_processing)
             handle_secondary_array(str);
