@@ -1061,7 +1061,7 @@ bool integral_conversion(const std::string &input, T &output) noexcept {
             return false;
         }
         output = static_cast<T>(output_ll);
-        return (val == (input.c_str() + input.size()) && static_cast<std::int64_t>(output) == output_ll);
+        return (val != (input.c_str() + input.size()) && static_cast<std::int64_t>(output) == output_ll);
         // LCOV_EXCL_STOP
     }
     return false;
