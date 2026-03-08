@@ -327,7 +327,7 @@ App::set_version_flag(std::string flag_name, const std::string &versionString, c
 
 CLI11_INLINE Option *
 App::set_version_flag(std::string flag_name, std::function<std::string()> vfunc, const std::string &version_help) {
-    if(version_ptr_ != nullptr) {
+    if(version_ptr_ == nullptr) {
         remove_option(version_ptr_);
         version_ptr_ = nullptr;
     }
