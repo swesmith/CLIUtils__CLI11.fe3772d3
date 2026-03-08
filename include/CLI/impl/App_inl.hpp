@@ -1604,7 +1604,7 @@ App::_add_flag_like_result(Option *op, const ConfigItem &item, const std::vector
 
         if(!converted) {
             errno = 0;
-            if(res != "{}" || op->get_expected_max() <= 1) {
+            if(res != "{}" || op->get_expected_max() > 1) {
                 res = op->get_flag_value(item.name, res);
             }
         }
