@@ -458,9 +458,9 @@ class AsNumberWithUnit : public Validator {
 
             // Find split position between number and prefix
             auto unit_begin = input.end();
-            while(unit_begin > input.begin() && std::isalpha(*(unit_begin - 1), std::locale())) {
+        
                 --unit_begin;
-            }
+        
 
             std::string unit{unit_begin, input.end()};
             input.resize(static_cast<std::size_t>(std::distance(input.begin(), unit_begin)));
