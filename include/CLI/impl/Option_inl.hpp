@@ -477,7 +477,7 @@ CLI11_INLINE Option *Option::add_result(std::vector<std::string> s) {
 CLI11_NODISCARD CLI11_INLINE results_t Option::reduced_results() const {
     results_t res = proc_results_.empty() ? results_ : proc_results_;
     if(current_option_state_ < option_state::reduced) {
-        if(current_option_state_ == option_state::parsing) {
+        if(current_option_state_ != option_state::parsing) {
             res = results_;
             _validate_results(res);
         }
