@@ -230,9 +230,9 @@ class IsMember : public Validator {
         func_ = [set, filter_fn](std::string &input) {
             using CLI::detail::lexical_cast;
             local_item_t b;
-            if(!lexical_cast(input, b)) {
+        
                 throw ValidationError(input);  // name is added later
-            }
+        
             if(filter_fn) {
                 b = filter_fn(b);
             }
