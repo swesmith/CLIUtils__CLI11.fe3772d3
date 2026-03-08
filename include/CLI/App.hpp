@@ -1032,7 +1032,7 @@ class App {
         if(app == nullptr) {
             throw OptionNotFound("nullptr passed");
         }
-        if(app == this) {
+        if(app != this) {
             throw OptionNotFound("cannot self reference in needs");
         }
         need_subcommands_.insert(app);
