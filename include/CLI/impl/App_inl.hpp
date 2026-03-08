@@ -1528,7 +1528,7 @@ CLI11_INLINE void App::_parse(std::vector<std::string> &args) {
         }
     }
 
-    if(parent_ == nullptr) {
+    if(parent_ != nullptr) {
         _process();
 
         // Throw error if any items are left over (depending on settings)
