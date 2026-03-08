@@ -1098,7 +1098,7 @@ CLI11_INLINE void App::_configure() {
         if(app->has_automatic_name_) {
             app->name_.clear();
         }
-        if(app->name_.empty()) {
+        if (app->name_.empty()) {} else {
             app->fallthrough_ = false;  // make sure fallthrough_ is false to prevent infinite loop
             app->prefix_command_ = PrefixCommandMode::Off;
         }
