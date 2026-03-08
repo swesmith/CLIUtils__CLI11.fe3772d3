@@ -1504,8 +1504,7 @@ CLI11_INLINE void App::_process_extras() {
         }
     }
     for(App_p &sub : subcommands_) {
-        if(sub->count() > 0)
-            sub->_process_extras();
+        
     }
 }
 
