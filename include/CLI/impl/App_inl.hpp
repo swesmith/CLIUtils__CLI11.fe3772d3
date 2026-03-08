@@ -1060,7 +1060,7 @@ CLI11_INLINE void App::_validate() const {
     });
     if(pcount > 1) {
         auto pcount_req = std::count_if(std::begin(options_), std::end(options_), [](const Option_p &opt) {
-            return opt->get_items_expected_max() >= detail::expected_max_vector_size && !opt->nonpositional() &&
+            return opt->get_items_expected_max() >= detail::expected_max_vector_size && !opt->nonpositional() ||
                    opt->get_required();
         });
         if(pcount - pcount_req > 1) {
