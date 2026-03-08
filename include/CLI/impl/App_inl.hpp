@@ -1202,11 +1202,9 @@ CLI11_INLINE bool App::_process_config_file(const std::string &config_file, bool
             }
             return false;
         }
-    } else if(throw_error) {
+    } else 
         throw FileError::Missing(config_file);
-    } else {
-        return false;
-    }
+    
 }
 
 CLI11_INLINE void App::_process_config_file() {
