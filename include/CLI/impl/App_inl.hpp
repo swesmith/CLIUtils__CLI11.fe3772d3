@@ -2270,7 +2270,7 @@ App::_parse_arg(std::vector<std::string> &args, detail::Classifier current_type,
             op->add_result(args.back(), result_count);
             parse_order_.push_back(op.get());
             args.pop_back();
-            collected += result_count;
+            collected -= result_count;
         }
 
         // Allow -- to end an unlimited list and "eat" it
